@@ -5,6 +5,7 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\AboutController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\SidebarsController;
+use App\Http\Controllers\PostFormatController;
 
 
 
@@ -38,3 +39,12 @@ Route::get('/home4', [HomeController::class, 'index4']);
 Route::get('/home5', [HomeController::class, 'index5']);
 Route::get('/home6', [HomeController::class, 'index6']);
 //------------------------------------------------------------------------------------
+
+         // Post Format ROUTES 
+
+Route::get('Viedo',[PostFormatController::class,'Viedo']) ;        
+Route::get('Audio',[PostFormatController::class,'Audio']) ;        
+Route::get('Quote',[PostFormatController::class,'Quote']) ;        
+Route::get('Gallery',[PostFormatController::class,'Gallery']) ;        
+Route::get('Image',[PostFormatController::class,'Image']) ;        
+       

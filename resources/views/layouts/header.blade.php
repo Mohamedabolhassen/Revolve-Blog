@@ -42,7 +42,7 @@
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-2 col-md-4 text-center d-none d-lg-block">
-          <a class="navbar-brand " href="index.html">
+          <a class="navbar-brand " href="/home">
             <img src="images/logo.png" alt="" class="img-fluid">
           </a>
       </div>
@@ -89,11 +89,11 @@
                            Post Format
                           </a>
                           <div class="dropdown-menu" aria-labelledby="navbarDropdown3">
-                            <a class="dropdown-item" href="post-video.html">Video Formats</a>
-                            <a class="dropdown-item" href="post-audio.html">Audio Format</a>
-                            <a class="dropdown-item" href="post-link.html">Quote Format</a>
-                            <a class="dropdown-item" href="post-gallery.html">Gallery Format</a>
-                            <a class="dropdown-item" href="post-image.html">Image Format</a>
+                            <a class="dropdown-item" href="/Viedo">Video Formats</a>
+                            <a class="dropdown-item" href="/Audio">Audio Format</a>
+                            <a class="dropdown-item" href="/Quote">Quote Format</a>
+                            <a class="dropdown-item" href="/Gallery">Gallery Format</a>
+                            <a class="dropdown-item" href="/Image">Image Format</a>
                           </div>
                       </li>
                       
